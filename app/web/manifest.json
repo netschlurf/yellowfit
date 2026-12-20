@@ -1,11 +1,11 @@
 {
-    "name": "yellowfit",
-    "short_name": "yellowfit",
+    "name": "Pamuk Fitness",
+    "short_name": "Pamuk Fitness",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Pamuk Fitness - persoenliche Fitness-App mit Trainingslog.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

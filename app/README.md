@@ -1,17 +1,41 @@
-# yellowfit
+﻿# Pamuk Fitness – Flutter-App
 
-A new Flutter project.
+Persönliche Fitness-App mit Trainingslog. Geplant: lokale SQLite-Datenbank,
+Anbindung an ein Node.js-Backend mit WebSocket-Live-Updates und später der
+Import eines JSON-Trainingsplans.
 
-## Getting Started
+Aktueller Stand: visuelles Gerüst mit Theme und Tab-Navigation, keine Daten
+und keine Logik.
 
-This project is a starting point for a Flutter application.
+## Struktur
 
-A few resources to get you started if this is your first Flutter project:
+```
+lib/
+├── main.dart                   Einstieg, MaterialApp mit Theme
+├── theme/
+│   └── app_theme.dart          Farben (AppColors) und Material-3-Theme (AppTheme)
+├── screens/                    ein StatelessWidget pro Tab
+│   ├── training_screen.dart
+│   ├── stats_screen.dart
+│   └── profile_screen.dart
+└── widgets/                    wiederverwendbare Komponenten
+    ├── app_shell.dart          Scaffold mit AppBar und NavigationBar
+    └── placeholder_screen.dart Platzhalter-Inhalt für Screens
+```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Design
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Gelb-Schwarz-Theme, Material 3 mit dunkler Basis:
+
+- Primär `#FFD100` (Gelb)
+- Hintergrund `#0D0D0D` (Schwarz)
+- Sekundär `#1A1A1A` (Dunkelgrau)
+- Akzent `#FFFFFF` (Weiß)
+
+## Entwicklung
+
+```sh
+flutter pub get
+flutter run
+flutter test
+```
