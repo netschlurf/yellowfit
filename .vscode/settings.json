@@ -1,0 +1,8 @@
+{
+  "dart.flutterSdkPath": "D:\\flutter",
+  "dart.lineLength": 80,
+  "[dart]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "Dart-Code.dart-code"
+  }
+}
