@@ -1,11 +1,11 @@
-{
+﻿{
   "version": "0.2.0",
   "configurations": [
     {
       "name": "Pamuk Fitness (Windows)",
       "type": "dart",
       "request": "launch",
-      "cwd": "${workspaceFolder}/app",
+      "cwd": "app",
       "program": "lib/main.dart",
       "deviceId": "windows"
     },
@@ -13,7 +13,7 @@
       "name": "Pamuk Fitness (Chrome)",
       "type": "dart",
       "request": "launch",
-      "cwd": "${workspaceFolder}/app",
+      "cwd": "app",
       "program": "lib/main.dart",
       "deviceId": "chrome"
     },
@@ -21,14 +21,14 @@
       "name": "Pamuk Fitness (Gerät wählen)",
       "type": "dart",
       "request": "launch",
-      "cwd": "${workspaceFolder}/app",
+      "cwd": "app",
       "program": "lib/main.dart"
     },
     {
       "name": "Pamuk Fitness (Profile)",
       "type": "dart",
       "request": "launch",
-      "cwd": "${workspaceFolder}/app",
+      "cwd": "app",
       "program": "lib/main.dart",
       "flutterMode": "profile"
     }
