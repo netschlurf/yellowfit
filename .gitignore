@@ -22,25 +22,7 @@ dist/
 npm-debug.log*
 
 # --- Flutter / Dart (app/) ---
-app/.dart_tool/
-app/.packages
-app/.pub-cache/
-app/.pub/
-app/build/
-app/.flutter-plugins
-app/.flutter-plugins-dependencies
-app/*.lock
-!app/pubspec.lock
-app/android/.gradle/
-app/android/local.properties
+# siehe app/.gitignore (von flutter create generiert)
 app/android/key.properties
 app/android/**/*.keystore
 app/android/**/*.jks
-app/ios/Pods/
-app/ios/.symlinks/
-app/ios/Flutter/Flutter.framework
-app/ios/Flutter/Flutter.podspec
-app/ios/Flutter/ephemeral/
-app/macos/Flutter/ephemeral/
-app/linux/flutter/ephemeral/
-app/windows/flutter/ephemeral/
